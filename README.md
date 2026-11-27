@@ -2,7 +2,7 @@
   
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Technologist%20Light%20Skin%20Tone.png" alt="Developer" width="120"/>
 
-  <h1>¡Hola, soy Fernando Ugalde!</h1>
+  <h1>¡Hi, I'm Fernando Ugalde!</h1>
 
   <p><b>Computer Engineer Student @ IPN | Full-Stack Developer and Software Design</b></p>
 
